@@ -13,7 +13,7 @@
 ## Две копии мини-приложения
 
 - [ ] `public/app/index.html`, `styles.css`, `app.js` совпадают с `eslavia-app` по git-blob. `data/catalog.json` нет: у `h-300k` сайт ссылается на `https://t.me/eslavia_opt/344` (в `data/tg-posts.json` сообщения 344–346), приложение ссылается на канал без номера. Текст «Заказать» из-за этого тоже другой. Остальные 103 id совпали по полям.
-- [ ] `Pipeline` пишет `eslavia-app` только при непустом `APP_REPO`. В `tools/admin-api/index.py` значение по умолчанию пустое. `.github/workflows/tg-queue.yml` явно ставит `APP_REPO: ""` и тем самым перекрывает запасное `Paulos99/eslavia-app` в `flush_tg_queue.py`.
+- [ ] `Pipeline` пишет `eslavia-app` только при непустом `APP_REPO`. В `tools/admin-api/index.py` значение по умолчанию пустое. `.github/workflows/tg-queue.yml` явно ставит `APP_REPO: ""` и тем самым перекрывает запасное `Paulos99/eslavia-app` в `flush_tg_queue.py`. В истории `eslavia-app` коммиты кабинета есть (HEAD `c96bf32`), но ссылка `h-300k` там без номера поста.
 - [ ] `eslavia-app/scripts/build_data.py` и `scripts/sync_to_site.sh` смотрят на локальные каталоги `/workspace/eslavia-site` и `/workspace/eslavia-tg`. Таких путей в git-репозиториях нет. Имя репозитория сайта: `eslavia`.
 - [ ] `scripts/build_data.py` в репозитории сайта делает другую работу (краул → JSON, WebP, PDF). Одно имя у двух разных скриптов.
 
