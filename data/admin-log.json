@@ -1145,6 +1145,24 @@
    "oldPost": 350,
    "base": "49255e88ff012c033ae02a1212158bc1d729bb72",
    "batch": "8d449e70"
+  },
+  {
+   "t": "2026-11-30T18:47:44+03:00",
+   "action": "edit",
+   "id": "mt-103-kt",
+   "article": "МТ-103-КТ",
+   "name": "Толстовка МТ-103-КТ",
+   "changes": [
+    {
+     "field": "photos",
+     "label": "Фото",
+     "old": "",
+     "new": "7 шт."
+    }
+   ],
+   "src": "Кабинет",
+   "base": "8f810f01c1a3e99d6af101c4a6bc24148f480651",
+   "batch": "fb6becc4"
   }
  ]
 }
