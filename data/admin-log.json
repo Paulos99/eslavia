@@ -1225,6 +1225,24 @@
    "oldPost": 360,
    "base": "a28a7b7e14423409dc444c127e69adb0ad5f0a84",
    "batch": "3df77948"
+  },
+  {
+   "t": "2026-11-30T18:50:40+03:00",
+   "action": "edit",
+   "id": "mt-103-st",
+   "article": "МТ-103-СТ",
+   "name": "Толстовка МТ-103-СТ",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "890 ₽",
+     "new": "760 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "d5824192d230eead9eb19bfbf0f74775643dba27",
+   "batch": "ca6828ab"
   }
  ]
 }
