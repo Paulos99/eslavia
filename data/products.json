@@ -3606,7 +3606,13 @@
     "material": "флис",
     "description": "",
     "availability": "Есть в наличии",
-    "images": [],
+    "images": [
+      "/images/products/mt-103-st/01.webp",
+      "/images/products/mt-103-st/02.webp",
+      "/images/products/mt-103-st/03.webp",
+      "/images/products/mt-103-st/04.webp",
+      "/images/products/mt-103-st/05.webp"
+    ],
     "sourceUrl": "https://www.wildberries.ru/catalog/1858823437/detail.aspx"
   },
   {
