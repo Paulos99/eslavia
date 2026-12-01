@@ -2819,7 +2819,14 @@
     "material": "хлопок",
     "description": "",
     "availability": "Есть в наличии",
-    "images": [],
+    "images": [
+      "/images/products/h-300c/01.webp",
+      "/images/products/h-300c/02.webp",
+      "/images/products/h-300c/03.webp",
+      "/images/products/h-300c/04.webp",
+      "/images/products/h-300c/05.webp",
+      "/images/products/h-300c/06.webp"
+    ],
     "sourceUrl": ""
   },
   {
