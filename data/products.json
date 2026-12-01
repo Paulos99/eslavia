@@ -2786,7 +2786,14 @@
     "material": "хлопок",
     "description": "",
     "availability": "Есть в наличии",
-    "images": [],
+    "images": [
+      "/images/products/h-300e/01.webp",
+      "/images/products/h-300e/02.webp",
+      "/images/products/h-300e/03.webp",
+      "/images/products/h-300e/04.webp",
+      "/images/products/h-300e/05.webp",
+      "/images/products/h-300e/06.webp"
+    ],
     "sourceUrl": ""
   },
   {
