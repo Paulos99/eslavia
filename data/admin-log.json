@@ -1345,6 +1345,217 @@
    "post": 324,
    "base": "d41c9ff99cfe753234f46ad319324b57b2c2f436",
    "batch": "c9ce9d30"
+  },
+  {
+   "t": "2026-12-01T14:23:28+03:00",
+   "action": "import-add",
+   "id": "h-300e",
+   "article": "Х-300Е",
+   "name": "халат домашний на молнии Х-300Е",
+   "changes": [
+    {
+     "field": "article",
+     "label": "Артикул",
+     "old": "",
+     "new": "Х-300Е"
+    },
+    {
+     "field": "name",
+     "label": "Название",
+     "old": "",
+     "new": "халат домашний на молнии Х-300Е"
+    },
+    {
+     "field": "category",
+     "label": "Категория",
+     "old": "",
+     "new": "Халаты"
+    },
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "",
+     "new": "415 ₽"
+    },
+    {
+     "field": "priceRetail",
+     "label": "Розница",
+     "old": "",
+     "new": "880 ₽"
+    },
+    {
+     "field": "sizes",
+     "label": "Размеры",
+     "old": "",
+     "new": "46-48, 50-52, 54-56, 58-60"
+    },
+    {
+     "field": "colors",
+     "label": "Цвета",
+     "old": "",
+     "new": "зеленый, коричневый"
+    },
+    {
+     "field": "material",
+     "label": "Материал",
+     "old": "",
+     "new": "хлопок"
+    },
+    {
+     "field": "availability",
+     "label": "Наличие",
+     "old": "",
+     "new": "Есть в наличии"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "6d2055d39c77364496ca61fd2a8098df48b780d6",
+   "batch": "1f223578"
+  },
+  {
+   "t": "2026-12-01T14:23:28+03:00",
+   "action": "import-add",
+   "id": "h-300c",
+   "article": "Х-300Ц",
+   "name": "халат домашний на молнии Х-300Ц",
+   "changes": [
+    {
+     "field": "article",
+     "label": "Артикул",
+     "old": "",
+     "new": "Х-300Ц"
+    },
+    {
+     "field": "name",
+     "label": "Название",
+     "old": "",
+     "new": "халат домашний на молнии Х-300Ц"
+    },
+    {
+     "field": "category",
+     "label": "Категория",
+     "old": "",
+     "new": "Халаты"
+    },
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "",
+     "new": "415 ₽"
+    },
+    {
+     "field": "priceRetail",
+     "label": "Розница",
+     "old": "",
+     "new": "880 ₽"
+    },
+    {
+     "field": "sizes",
+     "label": "Размеры",
+     "old": "",
+     "new": "46-48, 50-52, 54-56, 58-60"
+    },
+    {
+     "field": "colors",
+     "label": "Цвета",
+     "old": "",
+     "new": "белый, коричневый"
+    },
+    {
+     "field": "material",
+     "label": "Материал",
+     "old": "",
+     "new": "хлопок"
+    },
+    {
+     "field": "availability",
+     "label": "Наличие",
+     "old": "",
+     "new": "Есть в наличии"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "6d2055d39c77364496ca61fd2a8098df48b780d6",
+   "batch": "1f223578"
+  },
+  {
+   "t": "2026-12-01T14:23:28+03:00",
+   "action": "import-add",
+   "id": "h-300s",
+   "article": "Х-300С",
+   "name": "халат домашний на молнии Х-300С",
+   "changes": [
+    {
+     "field": "article",
+     "label": "Артикул",
+     "old": "",
+     "new": "Х-300С"
+    },
+    {
+     "field": "name",
+     "label": "Название",
+     "old": "",
+     "new": "халат домашний на молнии Х-300С"
+    },
+    {
+     "field": "category",
+     "label": "Категория",
+     "old": "",
+     "new": "Халаты"
+    },
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "",
+     "new": "415 ₽"
+    },
+    {
+     "field": "priceRetail",
+     "label": "Розница",
+     "old": "",
+     "new": "880 ₽"
+    },
+    {
+     "field": "sizes",
+     "label": "Размеры",
+     "old": "",
+     "new": "46-48, 50-52, 54-56, 58-60"
+    },
+    {
+     "field": "colors",
+     "label": "Цвета",
+     "old": "",
+     "new": "синий, розовый"
+    },
+    {
+     "field": "material",
+     "label": "Материал",
+     "old": "",
+     "new": "хлопок"
+    },
+    {
+     "field": "availability",
+     "label": "Наличие",
+     "old": "",
+     "new": "Есть в наличии"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "6d2055d39c77364496ca61fd2a8098df48b780d6",
+   "batch": "1f223578"
+  },
+  {
+   "t": "2026-12-01T14:23:28+03:00",
+   "action": "import",
+   "note": "добавлено 3",
+   "src": "Кабинет",
+   "articles": [
+    "Х-300Е",
+    "Х-300Ц",
+    "Х-300С"
+   ],
+   "base": "6d2055d39c77364496ca61fd2a8098df48b780d6",
+   "batch": "1f223578"
   }
  ]
 }

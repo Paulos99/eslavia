@@ -2764,6 +2764,84 @@
     "sourceUrl": "https://www.wildberries.ru/catalog/2146290333/detail.aspx"
   },
   {
+    "id": "h-300e",
+    "article": "Х-300Е",
+    "name": "халат домашний на молнии Х-300Е",
+    "category": "Халаты",
+    "categories": [
+      "Халаты"
+    ],
+    "priceRetail": 880.0,
+    "priceWholesale": 415.0,
+    "sizes": [
+      "46-48",
+      "50-52",
+      "54-56",
+      "58-60"
+    ],
+    "colors": [
+      "зеленый",
+      "коричневый"
+    ],
+    "material": "хлопок",
+    "description": "",
+    "availability": "Есть в наличии",
+    "images": [],
+    "sourceUrl": ""
+  },
+  {
+    "id": "h-300c",
+    "article": "Х-300Ц",
+    "name": "халат домашний на молнии Х-300Ц",
+    "category": "Халаты",
+    "categories": [
+      "Халаты"
+    ],
+    "priceRetail": 880.0,
+    "priceWholesale": 415.0,
+    "sizes": [
+      "46-48",
+      "50-52",
+      "54-56",
+      "58-60"
+    ],
+    "colors": [
+      "белый",
+      "коричневый"
+    ],
+    "material": "хлопок",
+    "description": "",
+    "availability": "Есть в наличии",
+    "images": [],
+    "sourceUrl": ""
+  },
+  {
+    "id": "h-300s",
+    "article": "Х-300С",
+    "name": "халат домашний на молнии Х-300С",
+    "category": "Халаты",
+    "categories": [
+      "Халаты"
+    ],
+    "priceRetail": 880.0,
+    "priceWholesale": 415.0,
+    "sizes": [
+      "46-48",
+      "50-52",
+      "54-56",
+      "58-60"
+    ],
+    "colors": [
+      "синий",
+      "розовый"
+    ],
+    "material": "хлопок",
+    "description": "",
+    "availability": "Есть в наличии",
+    "images": [],
+    "sourceUrl": ""
+  },
+  {
     "id": "m-109tzh",
     "article": "М-109ТЖ",
     "name": "платье домашнее большие размеры М-109ТЖ",
