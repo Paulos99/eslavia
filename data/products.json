@@ -2852,7 +2852,15 @@
     "material": "хлопок",
     "description": "",
     "availability": "Есть в наличии",
-    "images": [],
+    "images": [
+      "/images/products/h-300s/01.webp",
+      "/images/products/h-300s/02.webp",
+      "/images/products/h-300s/03.webp",
+      "/images/products/h-300s/04.webp",
+      "/images/products/h-300s/05.webp",
+      "/images/products/h-300s/06.webp",
+      "/images/products/h-300s/07.webp"
+    ],
     "sourceUrl": ""
   },
   {
