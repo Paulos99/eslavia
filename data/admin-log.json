@@ -1676,6 +1676,16 @@
    "oldPost": 375,
    "base": "e1bb506576f5cee5d4b76ba5a14d1f992dbf94cc",
    "batch": "35a289e5"
+  },
+  {
+   "t": "2026-12-03T21:43:36+03:00",
+   "action": "nav",
+   "note": "навигация перевыложена и закреплена",
+   "src": "Автоматически",
+   "post": 382,
+   "oldPost": 380,
+   "base": "4adafebce4cf5b289ffccde8a1aa83323cf7394a",
+   "batch": "e7f48824"
   }
  ]
 }
