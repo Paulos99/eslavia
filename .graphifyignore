@@ -1,0 +1,21 @@
+# Граф строится по коду продукта. Картинки, сборка и служебные папки Spec Kit в него не входят.
+.specify/
+.cursor/
+graphify-out/
+node_modules/
+dist/
+data/raw/
+public/images/
+public/app/img/
+data/price-thumbs/
+*.pdf
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+.env
+.env.*
+*.token
+*.pem
+*.key

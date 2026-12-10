@@ -1,0 +1,20 @@
+---
+source_file: "scripts/_fix_pages_base2.py"
+type: "code"
+community: "Community 18"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_18
+---
+
+# _fix_pages_base2.py
+
+## Connections
+- [[pathlib]] - `imports_from` [EXTRACTED]
+- [[shutil]] - `imports` [EXTRACTED]
+- [[subprocess]] - `imports` [EXTRACTED]
+- [[time]] - `imports` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_18
