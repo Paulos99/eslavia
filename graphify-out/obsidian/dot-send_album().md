@@ -1,0 +1,19 @@
+---
+source_file: "tools/admin-api/core/tg.py"
+type: "code"
+community: "Community 8"
+location: "L83"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_8
+---
+
+# .send_album()
+
+## Connections
+- [[dot-_call()]] - `calls` [EXTRACTED]
+- [[dot-_tg_run()]] - `calls` [INFERRED]
+- [[Telegram]] - `method` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_8
