@@ -29,6 +29,9 @@ def main() -> None:
         "TG_TOKEN": (os.environ.get("TG_TOKEN") or "").strip()
         or (Path(token_file).expanduser().read_text().strip() if token_file else None),
         "TG_CHAT_ID": os.environ.get("TG_CHAT_ID", "-1004469691410"), "TG_DRY_RUN": False,
+        "TG_API_ID": (os.environ.get("TG_API_ID") or "").strip() or None,
+        "TG_API_HASH": (os.environ.get("TG_API_HASH") or "").strip() or None,
+        "TG_ADMIN_SESSION": (os.environ.get("TG_ADMIN_SESSION") or "").strip() or None,
         "IMAGE_BASE": "https://eslavia.ru",
     }
     pipe = Pipeline(cfg)

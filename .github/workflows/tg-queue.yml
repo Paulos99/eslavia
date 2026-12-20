@@ -45,6 +45,9 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TG_TOKEN: ${{ secrets.TG_TOKEN }}
+          TG_API_ID: ${{ secrets.TG_API_ID }}
+          TG_API_HASH: ${{ secrets.TG_API_HASH }}
+          TG_ADMIN_SESSION: ${{ secrets.TG_ADMIN_SESSION }}
           SITE_REPO: ${{ github.repository }}
           APP_REPO: ""
           COMMIT_SUFFIX: " [skip ci]"

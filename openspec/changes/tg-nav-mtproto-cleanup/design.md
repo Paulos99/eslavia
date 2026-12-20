@@ -50,7 +50,7 @@
 - Импортируют его: никто (workflow GitHub Actions)
 - Сам зависит от: ничего
 
-Итого затронуто: 6 модулей (`nav.py`, `pipeline.py`, `tg.py`, `flush_tg_queue.py`, `index.py`, `tg-queue.yml`)
+Итого затронуто: 7 модулей (`nav.py`, `pipeline.py`, `tg.py`, `flush_tg_queue.py`, `index.py`, `tg-queue.yml`, `test_nav_mtproto.py`)
 
 ## Что не видит граф кода
 

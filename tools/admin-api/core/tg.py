@@ -15,9 +15,11 @@ class TgError(Exception):
 
 
 class Telegram:
-    def __init__(self, token: str | None, chat_id: str, dry_run: bool = True, simulate_down: bool = False):
+    def __init__(self, token: str | None, chat_id: str, dry_run: bool = True, simulate_down: bool = False,
+                 mtproto: dict | None = None):
         self.token, self.chat_id, self.dry_run = token, chat_id, dry_run
         self.simulate_down = simulate_down
+        self.mtproto = mtproto or {}
         self.log: list[dict] = []
         if not dry_run and not token:
             raise TgError("нет токена бота")
@@ -140,3 +142,66 @@ class Telegram:
 
     def delete(self, message_ids: list[int]) -> None:
         self._call("deleteMessages", {"chat_id": self.chat_id, "message_ids": json.dumps(message_ids)})
+
+    def has_mtproto(self) -> bool:
+        return bool(self.mtproto.get("api_id") and self.mtproto.get("api_hash") and self.mtproto.get("session"))
+
+    def delete_mtproto(self, message_ids: list[int], channel: str | None = None) -> None:
+        """Delete channel messages older than 48 h via an admin MTProto session (Telethon). Lazy import."""
+        self.log.append({"method": "mtproto.delete_messages",
+                         "data": {"chat_id": self.chat_id, "message_ids": list(message_ids)}})
+        if self.dry_run:
+            return
+        if self.simulate_down:
+            raise TgError("Telegram недоступен (тест)")
+        if not self.has_mtproto():
+            raise TgError("MTProto-секреты не заданы")
+        _mtproto_delete_messages(
+            api_id=int(self.mtproto["api_id"]),
+            api_hash=str(self.mtproto["api_hash"]),
+            session=str(self.mtproto["session"]),
+            chat_id=self.chat_id,
+            message_ids=list(message_ids),
+            channel=channel,
+        )
+
+
+def _mtproto_delete_messages(api_id: int, api_hash: str, session: str, chat_id: str | int,
+                             message_ids: list[int], channel: str | None = None) -> None:
+    """Lazy Telethon wrapper so Yandex Cloud Functions never require telethon at import time."""
+    try:
+        import asyncio
+        from telethon import TelegramClient
+        from telethon.sessions import StringSession
+    except ImportError as e:
+        raise TgError("Telethon не установлен") from e
+
+    async def _run() -> None:
+        client = TelegramClient(StringSession(session), api_id, api_hash)
+        await client.connect()
+        try:
+            if not await client.is_user_authorized():
+                raise TgError("MTProto-сессия не авторизована")
+            peer = int(chat_id) if str(chat_id).lstrip("-").isdigit() else chat_id
+            entity = None
+            try:
+                entity = await client.get_input_entity(peer)
+            except ValueError:
+                if channel:
+                    try:
+                        entity = await client.get_input_entity(channel)
+                    except ValueError:
+                        entity = None
+                if entity is None:
+                    await client.get_dialogs()
+                    entity = await client.get_input_entity(peer)
+            await client.delete_messages(entity, message_ids)
+        finally:
+            await client.disconnect()
+
+    try:
+        asyncio.run(_run())
+    except TgError:
+        raise
+    except Exception as e:  # noqa: BLE001
+        raise TgError(f"MTProto: {e}") from e
