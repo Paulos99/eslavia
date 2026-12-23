@@ -1776,6 +1776,1838 @@
    "oldPost": 398,
    "base": "68c1a7aef4d841e2152c0ae6f27317fbd3cc24ce",
    "batch": "058cf6ee"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-126a",
+   "article": "М-126А",
+   "name": "платье домашнее М-126А",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "456 ₽",
+     "new": "390 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-109tm",
+   "article": "М-109ТМ",
+   "name": "платье домашнее большие размеры М-109ТМ",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "564 ₽",
+     "new": "459 ₽"
+    },
+    {
+     "field": "priceRetail",
+     "label": "Розница",
+     "old": "880 ₽",
+     "new": "910 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-125p",
+   "article": "М-125П",
+   "name": "платье сарафан домашнее М-125П",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "498 ₽",
+     "new": "445 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-102g",
+   "article": "М-102Г",
+   "name": "платье домашнее большие размеры М-102Г",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "378 ₽",
+     "new": "339 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "mtk-116k",
+   "article": "МТК-116К",
+   "name": "пижама для дома и сна МТК-116К",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "708 ₽",
+     "new": "598 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "mtk-116e",
+   "article": "МТК-116Е",
+   "name": "пижама для дома и сна МТК-116Е",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "708 ₽",
+     "new": "598 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "mtk-136se",
+   "article": "МТК-136СЕ",
+   "name": "пижама с футболкой и штанами МТК-136СЕ",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "564 ₽",
+     "new": "495 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-401s",
+   "article": "М-401С",
+   "name": "платье домашнее большие размеры М-401С",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "468 ₽",
+     "new": "425 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-401k",
+   "article": "М-401К",
+   "name": "платье домашнее большие размеры М-401К",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "468 ₽",
+     "new": "425 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-125e",
+   "article": "М-125Е",
+   "name": "платье сарафан домашнее М-125Е",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "498 ₽",
+     "new": "445 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-106cv",
+   "article": "М-106ЦВ",
+   "name": "платье домашнее большие размеры М-106ЦВ",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "468 ₽",
+     "new": "359 ₽"
+    },
+    {
+     "field": "priceRetail",
+     "label": "Розница",
+     "old": "890 ₽",
+     "new": "880 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "mtk-130i",
+   "article": "МТК-130И",
+   "name": "пижама для сна МТК-130И",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "410 ₽",
+     "new": "339 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-105h",
+   "article": "М-105Х",
+   "name": "платье домашнее большие размеры М-105Х",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "460 ₽",
+     "new": "365 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-101s",
+   "article": "М-101С",
+   "name": "платье домашнее большие размеры М-101С",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "650 ₽",
+     "new": "495 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-105s",
+   "article": "М-105С",
+   "name": "платье домашнее большие размеры М-105С",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "410 ₽",
+     "new": "365 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-105d",
+   "article": "М-105Д",
+   "name": "платье домашнее большие размеры М-105Д",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "408 ₽",
+     "new": "365 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-106p",
+   "article": "М-106П",
+   "name": "платье домашнее большие размеры М-106П",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "468 ₽",
+     "new": "359 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "mtk-130f",
+   "article": "МТК-130Ф",
+   "name": "пижама с шортами и майкой МТК-130Ф",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "410 ₽",
+     "new": "339 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "mtk-130ch",
+   "article": "МТК-130Ч",
+   "name": "пижама с шортами и майкой МТК-130Ч",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "410 ₽",
+     "new": "339 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "mtk-130b",
+   "article": "МТК-130Б",
+   "name": "пижама для сна МТК-130Б",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "410 ₽",
+     "new": "339 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "mtk-130a",
+   "article": "МТК-130А",
+   "name": "пижама для сна МТК-130А",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "410 ₽",
+     "new": "339 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "mtk-130v",
+   "article": "МТК-130В",
+   "name": "пижама для сна МТК-130В",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "410 ₽",
+     "new": "339 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-106",
+   "article": "М-106",
+   "name": "платье домашнее большие размеры М-106",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "468 ₽",
+     "new": "359 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-101i",
+   "article": "М-101И",
+   "name": "платье домашнее большие размеры М-101И",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "650 ₽",
+     "new": "459 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-101a",
+   "article": "М-101А",
+   "name": "платье домашнее большие размеры М-101А",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "650 ₽",
+     "new": "459 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-101c",
+   "article": "М-101Ц",
+   "name": "платье домашнее большие размеры М-101Ц",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "650 ₽",
+     "new": "459 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "n-100bs",
+   "article": "Н-100БС",
+   "name": "ночная сорочка ночнушка Н-100БС",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "320 ₽",
+     "new": "225 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-100ms",
+   "article": "М-100МС",
+   "name": "ночная сорочка ночнушка М-100МС",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "320 ₽",
+     "new": "225 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "n-100ks",
+   "article": "Н-100КС",
+   "name": "ночная сорочка ночнушка Н-100КС",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "320 ₽",
+     "new": "225 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-102",
+   "article": "М-102",
+   "name": "платье домашнее большие размеры М-102",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "420 ₽",
+     "new": "339 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-102e",
+   "article": "М-102Е",
+   "name": "платье домашнее большие размеры М-102Е",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "420 ₽",
+     "new": "339 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-105k",
+   "article": "М-105К",
+   "name": "платье домашнее большие размеры М-105К",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "460 ₽",
+     "new": "365 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-105t",
+   "article": "М-105Т",
+   "name": "платье домашнее большие размеры М-105Т",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "460 ₽",
+     "new": "365 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-105zh",
+   "article": "М-105Ж",
+   "name": "платье домашнее большие размеры М-105Ж",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "408 ₽",
+     "new": "365 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-101yu",
+   "article": "М-101Ю",
+   "name": "платье домашнее большие размеры М-101Ю",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "650 ₽",
+     "new": "459 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-109te",
+   "article": "М-109ТЕ",
+   "name": "платье домашнее большие размеры М-109ТЕ",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "564 ₽",
+     "new": "459 ₽"
+    },
+    {
+     "field": "priceRetail",
+     "label": "Розница",
+     "old": "880 ₽",
+     "new": "910 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-109tp",
+   "article": "М-109ТП",
+   "name": "платье домашнее большие размеры М-109ТП",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "564 ₽",
+     "new": "459 ₽"
+    },
+    {
+     "field": "priceRetail",
+     "label": "Розница",
+     "old": "880 ₽",
+     "new": "910 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "n-100f",
+   "article": "Н-100Ф",
+   "name": "ночная сорочка ночнушка Н-100Ф",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "320 ₽",
+     "new": "265 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "mtk-135b",
+   "article": "МТК-135Б",
+   "name": "пижама с штанами и майкой МТК-135Б",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "696 ₽",
+     "new": "399 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "mtk-104",
+   "article": "МТК-104",
+   "name": "пижама с шортами и майкой МТК-104",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "432 ₽",
+     "new": "357 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-125v",
+   "article": "М-125В",
+   "name": "платье сарафан в горошек М-125В",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "498 ₽",
+     "new": "445 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-127l",
+   "article": "М-127Л",
+   "name": "туника с капюшоном М-127Л",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "510 ₽",
+     "new": "395 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-125c",
+   "article": "М-125Ц",
+   "name": "платье сарафан в горошек М-125Ц",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "498 ₽",
+     "new": "445 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-125b",
+   "article": "М-125Б",
+   "name": "платье сарафан в горошек М-125Б",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "498 ₽",
+     "new": "445 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-127s",
+   "article": "М-127С",
+   "name": "туника с капюшоном М-127С",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "510 ₽",
+     "new": "395 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-127k",
+   "article": "М-127К",
+   "name": "туника с капюшоном М-127К",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "510 ₽",
+     "new": "395 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-125s",
+   "article": "М-125С",
+   "name": "платье сарафан домашнее М-125С",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "498 ₽",
+     "new": "445 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-102h",
+   "article": "М-102Х",
+   "name": "платье домашнее большие размеры М-102Х",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "390 ₽",
+     "new": "339 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-102c",
+   "article": "М-102Ц",
+   "name": "платье домашнее большие размеры М-102Ц",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "390 ₽",
+     "new": "339 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-102yar",
+   "article": "М-102ЯР",
+   "name": "платье домашнее большие размеры М-102ЯР",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "390 ₽",
+     "new": "339 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-102f",
+   "article": "М-102Ф",
+   "name": "платье домашнее большие размеры М-102Ф",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "390 ₽",
+     "new": "389 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-127ch",
+   "article": "М-127Ч",
+   "name": "туника с капюшоном М-127Ч",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "510 ₽",
+     "new": "395 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-101b",
+   "article": "М-101Б",
+   "name": "платье домашнее большие размеры М-101Б",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "650 ₽",
+     "new": "495 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-101r",
+   "article": "М-101Р",
+   "name": "платье домашнее большие размеры М-101Р",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "650 ₽",
+     "new": "495 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-125m",
+   "article": "М-125М",
+   "name": "платье сарафан домашнее М-125М",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "498 ₽",
+     "new": "445 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-105",
+   "article": "М-105",
+   "name": "платье домашнее большие размеры М-105",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "408 ₽",
+     "new": "365 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-106v",
+   "article": "М-106В",
+   "name": "платье домашнее большие размеры М-106В",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "468 ₽",
+     "new": "359 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-106d",
+   "article": "М-106Д",
+   "name": "платье домашнее большие размеры М-106Д",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "468 ₽",
+     "new": "359 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "k-301",
+   "article": "К-301",
+   "name": "халат домашний кимоно накидка К-301",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "820 ₽",
+     "new": "744 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "k-302",
+   "article": "К-302",
+   "name": "халат домашний кимоно накидка К-302",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "820 ₽",
+     "new": "744 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "h-315b",
+   "article": "Х-315Б",
+   "name": "халат домашний большие размеры Х-315Б",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "744 ₽",
+     "new": "529 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "h-300sk",
+   "article": "Х-300СК",
+   "name": "халат домашний с молнией Х-300СК",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "415 ₽",
+     "new": "419 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "h-300k",
+   "article": "Х-300К",
+   "name": "халат домашний с молнией Х-300К",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "415 ₽",
+     "new": "419 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "h-300g",
+   "article": "Х-300Г",
+   "name": "халат домашний с молнией Х-300Г",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "415 ₽",
+     "new": "419 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "h-300ck",
+   "article": "Х-300ЦК",
+   "name": "халат домашний с молнией Х-300ЦК",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "415 ₽",
+     "new": "419 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "h-300bk",
+   "article": "Х-300БК",
+   "name": "халат домашний на молнии Х-300БК",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "415 ₽",
+     "new": "419 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "h-300r",
+   "article": "Х-300Р",
+   "name": "халат домашний на молнии Х-300Р",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "415 ₽",
+     "new": "419 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "h-300e",
+   "article": "Х-300Е",
+   "name": "халат домашний на молнии Х-300Е",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "415 ₽",
+     "new": "419 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "h-300c",
+   "article": "Х-300Ц",
+   "name": "халат домашний на молнии Х-300Ц",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "415 ₽",
+     "new": "419 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "h-300s",
+   "article": "Х-300С",
+   "name": "халат домашний на молнии Х-300С",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "415 ₽",
+     "new": "419 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-109tzh",
+   "article": "М-109ТЖ",
+   "name": "платье домашнее большие размеры М-109ТЖ",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "564 ₽",
+     "new": "459 ₽"
+    },
+    {
+     "field": "priceRetail",
+     "label": "Розница",
+     "old": "880 ₽",
+     "new": "910 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "mtk-116n",
+   "article": "МТК-116Н",
+   "name": "пижама для дома и сна МТК-116Н",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "708 ₽",
+     "new": "598 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "mtk-116l",
+   "article": "МТК-116Л",
+   "name": "пижама для дома и сна МТК-116Л",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "708 ₽",
+     "new": "598 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "mtk-116a",
+   "article": "МТК-116А",
+   "name": "пижама для дома и сна МТК-116А",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "708 ₽",
+     "new": "598 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "mtk-116m",
+   "article": "МТК-116М",
+   "name": "пижама для дома и сна МТК-116М",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "708 ₽",
+     "new": "598 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "n-100gr",
+   "article": "Н-100ГР",
+   "name": "ночная сорочка ночнушка Н-100ГР",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "320 ₽",
+     "new": "265 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "mtk-135k",
+   "article": "МТК-135К",
+   "name": "пижама с штанами и майкой МТК-135К",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "696 ₽",
+     "new": "399 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "mtk-135s",
+   "article": "МТК-135С",
+   "name": "пижама с штанами и майкой МТК-135С",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "696 ₽",
+     "new": "399 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-125r",
+   "article": "М-125Р",
+   "name": "платье сарафан домашнее М-125Р",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "498 ₽",
+     "new": "445 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-106n",
+   "article": "М-106Н",
+   "name": "платье домашнее большие размеры М-106Н",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "468 ₽",
+     "new": "359 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-102n",
+   "article": "М-102Н",
+   "name": "платье домашнее большие размеры М-102Н",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "420 ₽",
+     "new": "389 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "mtk-116zh",
+   "article": "МТК-116Ж",
+   "name": "пижама для дома и сна МТК-116Ж",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "708 ₽",
+     "new": "598 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-125i",
+   "article": "М-125И",
+   "name": "платье сарафан домашнее М-125И",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "498 ₽",
+     "new": "445 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-126ch",
+   "article": "М-126Ч",
+   "name": "платье домашнее М-126Ч",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "456 ₽",
+     "new": "395 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-126k",
+   "article": "М-126К",
+   "name": "платье домашнее М-126К",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "456 ₽",
+     "new": "395 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-126e",
+   "article": "М-126Е",
+   "name": "платье домашнее М-126Е",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "456 ₽",
+     "new": "395 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "mtk-130l",
+   "article": "МТК-130Л",
+   "name": "пижама с шортами и майкой МТК-130Л",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "410 ₽",
+     "new": "339 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-101k",
+   "article": "М-101К",
+   "name": "платье домашнее большие размеры М-101К",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "650 ₽",
+     "new": "495 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-105sh",
+   "article": "М-105Ш",
+   "name": "платье домашнее большие размеры М-105Ш",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "460 ₽",
+     "new": "365 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-105m",
+   "article": "М-105М",
+   "name": "платье домашнее большие размеры М-105М",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "460 ₽",
+     "new": "365 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "n-150s",
+   "article": "Н-150С",
+   "name": "ночная сорочка большие размеры Н-150С",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "320 ₽",
+     "new": "265 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "n-150k",
+   "article": "Н-150К",
+   "name": "ночная сорочка большие размеры Н-150К",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "320 ₽",
+     "new": "265 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-106sz",
+   "article": "М-106Сз",
+   "name": "платье домашнее большие размеры М-106Сз",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "468 ₽",
+     "new": "359 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import-edit",
+   "id": "m-106zhz",
+   "article": "М-106Жз",
+   "name": "платье домашнее большие размеры М-106Жз",
+   "changes": [
+    {
+     "field": "priceWholesale",
+     "label": "Опт",
+     "old": "468 ₽",
+     "new": "359 ₽"
+    },
+    {
+     "field": "priceRetail",
+     "label": "Розница",
+     "old": "910 ₽",
+     "new": "880 ₽"
+    }
+   ],
+   "src": "Кабинет",
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
+  },
+  {
+   "t": "2026-12-23T12:46:54+03:00",
+   "action": "import",
+   "note": "изменено 94",
+   "src": "Кабинет",
+   "articles": [
+    "М-126А",
+    "М-109ТМ",
+    "М-125П",
+    "М-102Г",
+    "МТК-116К",
+    "МТК-116Е",
+    "МТК-136СЕ",
+    "М-401С",
+    "М-401К",
+    "М-125Е",
+    "М-106ЦВ",
+    "МТК-130И",
+    "М-105Х",
+    "М-101С",
+    "М-105С",
+    "М-105Д",
+    "М-106П",
+    "МТК-130Ф",
+    "МТК-130Ч",
+    "МТК-130Б",
+    "МТК-130А",
+    "МТК-130В",
+    "М-106",
+    "М-101И",
+    "М-101А",
+    "М-101Ц",
+    "Н-100БС",
+    "М-100МС",
+    "Н-100КС",
+    "М-102",
+    "М-102Е",
+    "М-105К",
+    "М-105Т",
+    "М-105Ж",
+    "М-101Ю",
+    "М-109ТЕ",
+    "М-109ТП",
+    "Н-100Ф",
+    "МТК-135Б",
+    "МТК-104",
+    "М-125В",
+    "М-127Л",
+    "М-125Ц",
+    "М-125Б",
+    "М-127С",
+    "М-127К",
+    "М-125С",
+    "М-102Х",
+    "М-102Ц",
+    "М-102ЯР",
+    "М-102Ф",
+    "М-127Ч",
+    "М-101Б",
+    "М-101Р",
+    "М-125М",
+    "М-105",
+    "М-106В",
+    "М-106Д",
+    "К-301",
+    "К-302",
+    "Х-315Б",
+    "Х-300СК",
+    "Х-300К",
+    "Х-300Г",
+    "Х-300ЦК",
+    "Х-300БК",
+    "Х-300Р",
+    "Х-300Е",
+    "Х-300Ц",
+    "Х-300С",
+    "М-109ТЖ",
+    "МТК-116Н",
+    "МТК-116Л",
+    "МТК-116А",
+    "МТК-116М",
+    "Н-100ГР",
+    "МТК-135К",
+    "МТК-135С",
+    "М-125Р",
+    "М-106Н",
+    "М-102Н",
+    "МТК-116Ж",
+    "М-125И",
+    "М-126Ч",
+    "М-126К",
+    "М-126Е",
+    "МТК-130Л",
+    "М-101К",
+    "М-105Ш",
+    "М-105М",
+    "Н-150С",
+    "Н-150К",
+    "М-106Сз",
+    "М-106Жз"
+   ],
+   "base": "2cad758974c3a3cbc110202be9b194431b0d4374",
+   "batch": "c6270810"
   }
  ]
 }
