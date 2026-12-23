@@ -1,4 +1,597 @@
 {
   "version": 1,
-  "items": {}
+  "items": {
+    "mtk-130a": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "mtk-130v": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "m-106": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "m-101i": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "m-101a": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "m-101c": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "n-100bs": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "m-100ms": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "n-100ks": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "m-102": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "m-102e": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "m-105k": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "m-105t": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "m-105zh": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "m-101yu": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "m-109te": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "m-109tp": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "n-100f": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "mtk-135b": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "mtk-104": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "m-125v": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "m-127l": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "m-125c": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "m-125b": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "m-127s": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "m-127k": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "m-125s": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "m-102h": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "m-102c": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "m-102yar": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "m-102f": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "m-127ch": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "m-101b": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "m-101r": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "m-125m": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "m-105": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "m-106v": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "m-106d": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "k-301": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "k-302": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "h-315b": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "h-300sk": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "h-300k": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "h-300g": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "h-300ck": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "h-300bk": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "h-300r": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "h-300e": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "h-300c": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "h-300s": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "m-109tzh": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "mtk-116n": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "mtk-116l": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "mtk-116a": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "mtk-116m": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "n-100gr": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "mtk-135k": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "mtk-135s": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "m-125r": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "m-106n": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "m-102n": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "mtk-116zh": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "m-125i": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "m-126ch": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "m-126k": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "m-126e": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "mtk-130l": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "m-101k": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "m-105sh": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "m-105m": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "n-150s": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "n-150k": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "m-106sz": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    },
+    "m-106zhz": {
+      "what": [
+        "caption"
+      ],
+      "since": "2026-12-23T09:47:51+0000",
+      "reason": "Telegram недоступен (ConnectTimeout)",
+      "at": "2026-12-23T09:47:51+0000"
+    }
+  }
 }
