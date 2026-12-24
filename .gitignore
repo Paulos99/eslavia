@@ -15,3 +15,5 @@ tmp-qa/
 data/_backup_before_wb_import/
 .gh-pages-deploy*/
 gh-pages-*/
+*.session
+*.session-journal
